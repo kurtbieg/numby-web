@@ -13,6 +13,8 @@ async function boot() {
     companyName: 'Simple Machine',
     productName: 'Numbers Go Up Web',
     productVersion: '1.0',
+    autoSyncPersistentDataPath: true,
+
     devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
   };
   const files = {dataUrl: 'application/octet-stream', frameworkUrl: 'text/javascript', codeUrl: 'application/wasm'};
